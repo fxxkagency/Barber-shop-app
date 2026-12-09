@@ -43,3 +43,4 @@ next-env.d.ts
 
 # local demo data (quote requests, artwork) — never commit
 /.data
+/docs/screenshots
